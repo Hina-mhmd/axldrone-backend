@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_product_view_360_configs",
+  "info": {
+    "displayName": "360° frames",
+    "icon": "landscape",
+    "description": "Upload all 360° images in order (drag to reorder). The site uses these uploads only — no folder paths or frame counts to configure."
+  },
+  "options": {},
+  "attributes": {
+    "section": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": ["images"],
+      "required": false,
+      "description": "360° frames in display order. Upload every angle; the viewer uses this list directly."
+    }
+  },
+  "config": {}
+}

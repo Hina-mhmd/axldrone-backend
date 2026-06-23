@@ -1,0 +1,54 @@
+{
+  "kind": "singleType",
+  "collectionName": "homes",
+  "info": {
+    "singularName": "home",
+    "pluralName": "homes",
+    "displayName": "Home"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "Home"
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo"
+    },
+    "metaKeywords": {
+      "type": "text",
+      "maxLength": 500
+    },
+    "customCss": {
+      "type": "text"
+    },
+    "banner": {
+      "type": "component",
+      "component": "home.banner",
+      "repeatable": true
+    },
+    "Blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "blocks.cta-section",
+        "blocks.our-drones",
+        "blocks.split-reveal-section",
+        "blocks.solutions-section",
+        "blocks.build-section",
+        "blocks.drone-components-section",
+        "blocks.software-features-section",
+        "blocks.story-section",
+        "blocks.testimonials-section",
+        "blocks.partner-logos-section",
+        "blocks.news-section",
+        "blocks.faq-section",
+        "blocks.industry-logos-section"
+      ]
+    }
+  }
+}

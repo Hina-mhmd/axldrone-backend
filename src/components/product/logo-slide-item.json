@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_product_logo_slide_items",
+  "info": {
+    "displayName": "Logo slide",
+    "icon": "picture",
+    "description": "One logo: uploaded image and alt text."
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "description": "Logo file (SVG or PNG recommended)."
+    },
+    "alt": {
+      "type": "string",
+      "default": "",
+      "description": "Alt text for this logo. Overrides the Media Library alternative text when set."
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_product_feature_split_rows",
+  "info": {
+    "displayName": "Feature row (image + text)",
+    "icon": "layer",
+    "description": "One alternating row: heading, body copy, and optional side image (feature split section)."
+  },
+  "options": {},
+  "attributes": {
+    "featureItems": {
+      "type": "component",
+      "component": "product.featured-rows",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

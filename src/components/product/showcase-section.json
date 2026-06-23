@@ -1,0 +1,56 @@
+{
+  "collectionName": "components_product_showcase_sections",
+  "info": {
+    "displayName": "360° showcase",
+    "icon": "apps",
+    "description": "Product showcase: static image when 360° is off; upload frames under 360° frames when 360° is on."
+  },
+  "options": {},
+  "attributes": {
+    "variant": {
+      "type": "enumeration",
+      "enum": ["dark", "light"],
+      "default": "dark",
+      "required": false,
+      "description": "Section style: dark adds dark-product-showcase styling; light uses the default showcase look."
+    },
+    "watermarkText": {
+      "type": "string",
+      "default": "",
+      "description": "Large watermark text over the viewer (often the product name, e.g. Peregrine)."
+    },
+    "enable360": {
+      "type": "boolean",
+      "default": false,
+      "description": "When enabled, show the draggable 360° viewer. When off, the static image below is shown."
+    },
+    "staticImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "description": "Still product image when 360° is off (or as fallback if 360° is enabled but not configured)."
+    },
+    "staticImageAlt": {
+      "type": "string",
+      "default": "",
+      "description": "Alt text for the static image."
+    },
+    "view360": {
+      "type": "component",
+      "repeatable": false,
+      "component": "product.view-360-config",
+      "description": "Upload 360° frames in order (only when 360° is enabled).",
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "enable360"
+            },
+            true
+          ]
+        }
+      }
+    }
+  },
+  "config": {}
+}

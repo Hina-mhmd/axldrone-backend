@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_product_split_reveal_blocks",
+  "info": {
+    "displayName": "Split reveal headline",
+    "icon": "pencil",
+    "description": "Large animated sentence below feature icons. Use {highlight} for accent phrases (multiple allowed)."
+  },
+  "options": {},
+  "attributes": {
+    "asTag": {
+      "type": "enumeration",
+      "default": "div",
+      "enum": [
+        "div",
+        "h1",
+        "h2",
+        "p"
+      ]
+    },
+    "headlineText": {
+      "type": "text"
+    },
+    "variant": {
+      "type": "enumeration",
+      "required": false,
+      "default": "dark",
+      "enum": [
+        "dark",
+        "light"
+      ]
+    }
+  },
+  "config": {}
+}

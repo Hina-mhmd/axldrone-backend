@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_blocks_our_drones",
+  "info": {
+    "displayName": "Our Drones",
+    "icon": "grid",
+    "description": "Homepage product grid. Card size is automatic from list order (see Drones field)."
+  },
+  "options": {},
+  "attributes": {
+    "sectionTitle": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text",
+      "description": "Section intro copy under the title (plain text)."
+    },
+    "drones": {
+      "type": "component",
+      "component": "blocks.drone-card",
+      "repeatable": true,
+      "description": "Add cards top to bottom. Layout is fixed: 1st card = large (full width), 2nd and 3rd = small, 4th = large again, 5th and 6th = small, and so on. Reorder entries to change which product appears in each slot—do not pick a size manually."
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,66 @@
+{
+  "collectionName": "components_blocks_software_app_launch_banners",
+  "info": {
+    "displayName": "Software app launch banner",
+    "icon": "picture",
+    "description": "Full-width launch strip: headline with highlight line, hero graphic, store links, and primary download button."
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "description": "First part of the headline (e.g. Axl Viman Is Now)."
+    },
+    "highlight": {
+      "type": "string",
+      "description": "Emphasized word(s) on the second line (e.g. Available)."
+    },
+    "extraText": {
+      "type": "string",
+      "description": "Trailing words after the highlight (e.g. On)."
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "imageAlt": {
+      "type": "string",
+      "default": ""
+    },
+    "appStoreLink": {
+      "type": "string"
+    },
+    "playStoreLink": {
+      "type": "string"
+    },
+    "appStoreBadge": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "description": "App Store badge image."
+    },
+    "appStoreBadgeAlt": {
+      "type": "string",
+      "default": ""
+    },
+    "playStoreBadge": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "description": "Google Play badge image."
+    },
+    "playStoreBadgeAlt": {
+      "type": "string",
+      "default": ""
+    },
+    "downloadButton": {
+      "type": "component",
+      "repeatable": false,
+      "required": false,
+      "component": "shared.button",
+      "description": "Optional primary CTA. Shown only when both text and link are set."
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_blocks_drone_components_sections",
+  "info": {
+    "displayName": "Drone Components Section",
+    "icon": "grid",
+    "description": "Drone components slider section"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text",
+      "description": "Section intro (plain text)."
+    },
+    "buttons": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.button"
+    },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "home.drone-component-item"
+    }
+  },
+  "config": {}
+}

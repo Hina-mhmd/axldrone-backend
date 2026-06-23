@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_shared_navigation_columns",
+  "info": {
+    "displayName": "Navigation Column",
+    "icon": "bulletList",
+    "description": "Column heading with stacked links (mega menu centers)"
+  },
+  "options": {},
+  "attributes": {
+    "columnTitle": {
+      "type": "string"
+    },
+    "isLink": {
+      "type": "boolean",
+      "default": false
+    },
+    "columnTitleUrl": {
+      "type": "string",
+      "default": "",
+      "description": "Link for the column title when isLink is on. Type shop or /shop — saved as /shop on the site.",
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "isLink"
+            },
+            true
+          ]
+        }
+      }
+    },
+    "links": {
+      "type": "component",
+      "component": "shared.navigation-link",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

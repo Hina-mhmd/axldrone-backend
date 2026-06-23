@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_product_use_case_cards",
+  "info": {
+    "displayName": "Use case card",
+    "icon": "file",
+    "description": "Single card: title, description, and optional image (featured or grid item)."
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "desc": {
+      "type": "text"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "imageAlt": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    },
+    "openInNewTab": {
+      "type": "boolean"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_contact_info_items",
+  "info": {
+    "displayName": "Info item",
+    "icon": "phone",
+    "description": "Sidebar row: address (lines), phone, or email"
+  },
+  "options": {},
+  "attributes": {
+    "itemType": {
+      "type": "enumeration",
+      "enum": ["address", "phone", "email"],
+      "required": true,
+      "default": "address"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "lines": {
+      "type": "component",
+      "repeatable": true,
+      "component": "contact.text-line",
+      "description": "Address lines only"
+    },
+    "linkValue": {
+      "type": "string",
+      "description": "Phone (tel) or email (mailto) value — not used for address"
+    },
+    "linkText": {
+      "type": "string",
+      "description": "Display text for phone or email — not used for address"
+    }
+  }
+}

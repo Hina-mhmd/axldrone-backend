@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_product_spec_value_rows",
+  "info": {
+    "displayName": "Title and description",
+    "icon": "bulletList",
+    "description": "One row: title on the left, description on the right."
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": "Title (left column), e.g. Weight or Payload."
+    },
+    "valueText": {
+      "type": "text",
+      "default": "",
+      "description": "Description (right column), e.g. 5.07 lbs or axl OneView."
+    }
+  },
+  "config": {}
+}

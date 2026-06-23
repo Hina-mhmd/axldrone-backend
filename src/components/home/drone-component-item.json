@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_home_drone_component_items",
+  "info": {
+    "displayName": "Drone Component Item",
+    "icon": "grid",
+    "description": "Single drone component slide item"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text",
+      "description": "Card copy (plain text)."
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "imageAlt": {
+      "type": "string",
+      "default": "",
+      "description": "Alt text for the component image."
+    },
+    "button": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.button"
+    }
+  },
+  "config": {}
+}

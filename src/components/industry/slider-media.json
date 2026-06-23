@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_industry_slider_medias",
+  "info": {
+    "displayName": "Slider Media",
+    "icon": "cast"
+  },
+  "options": {},
+  "attributes": {
+    "Text": {
+      "type": "text",
+      "description": "Wrap words in {curly braces} to bold them on the site, e.g. {TKM Logistics} made their journey…"
+    },
+    "Video": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

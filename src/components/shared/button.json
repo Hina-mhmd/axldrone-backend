@@ -1,0 +1,47 @@
+{
+  "collectionName": "components_shared_buttons",
+  "info": {
+    "displayName": "Button",
+    "icon": "cursor",
+    "description": "CTA with optional border/filled styles. Enable “Use button type” to choose border-btn or filled-btn; leave off for default text link."
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string",
+      "required": true
+    },
+    "link": {
+      "type": "string"
+    },
+    "type": {
+      "type": "enumeration",
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "IsType"
+            },
+            true
+          ]
+        }
+      },
+      "default": "link",
+      "enum": [
+        "border-btn",
+        "filled-btn",
+        "link"
+      ]
+    },
+    "openInNewTab": {
+      "type": "boolean",
+      "default": false
+    },
+    "IsType": {
+      "type": "boolean",
+      "default": false,
+      "description": "When enabled, the Type field controls border / filled / link styling on the frontend."
+    }
+  },
+  "config": {}
+}

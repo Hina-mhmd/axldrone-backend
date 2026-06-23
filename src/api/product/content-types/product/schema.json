@@ -1,0 +1,64 @@
+{
+  "kind": "collectionType",
+  "collectionName": "products",
+  "info": {
+    "singularName": "product",
+    "pluralName": "products",
+    "displayName": "Products",
+    "description": "One entry per product URL (/products/[slug]/). Each block below maps to a section on the product detail page in the Next.js site."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true
+    },
+    "metaKeywords": {
+      "type": "text",
+      "maxLength": 500
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
+    },
+    "additionalSeo": {
+      "type": "component",
+      "component": "seo.additional-seo",
+      "repeatable": false
+    },
+    "customCss": {
+      "type": "text",
+      "description": "Page-level custom CSS injected on the live product page."
+    },
+    "Blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "product.mini-hero",
+        "product.intro-section",
+        "product.icon-feature-item",
+        "product.split-reveal-block",
+        "product.showcase-section",
+        "product.multi-360-section",
+        "product.feature-split-row",
+        "product.use-cases-section",
+        "product.specifications-section",
+        "product.specifications-with-download-section",
+        "product.brochure-cta",
+        "product.cta-banner-block",
+        "product.logo-slider-section",
+        "product.pdb-section",
+        "shared.content-html"
+      ],
+      "description": "Optional flexible content blocks to add anywhere in the page (e.g. for custom sections, embeds, or A/B testing)."
+    }
+  }
+}

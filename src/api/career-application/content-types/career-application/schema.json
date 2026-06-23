@@ -1,0 +1,63 @@
+{
+  "kind": "collectionType",
+  "collectionName": "career_applications",
+  "info": {
+    "singularName": "career-application",
+    "pluralName": "career-applications",
+    "displayName": "Career Application",
+    "description": "Job application submissions from career detail pages (read-only after save)."
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "jobTitle": {
+      "type": "string",
+      "required": true
+    },
+    "jobSlug": {
+      "type": "string"
+    },
+    "fullName": {
+      "type": "string",
+      "required": true
+    },
+    "qualification": {
+      "type": "string",
+      "required": true
+    },
+    "experience": {
+      "type": "string",
+      "required": true
+    },
+    "email": {
+      "type": "email",
+      "required": true
+    },
+    "mobile": {
+      "type": "string",
+      "required": true
+    },
+    "currentCity": {
+      "type": "string"
+    },
+    "currentCTC": {
+      "type": "string"
+    },
+    "resume": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["files"],
+      "description": "Uploaded resume file (PDF, DOC, DOCX)."
+    },
+    "resumeFileName": {
+      "type": "string",
+      "description": "Original file name (display / export; set automatically from upload)."
+    },
+    "consent": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "collectionName": "components_shared_seos",
+  "info": {
+    "name": "Seo",
+    "icon": "search",
+    "displayName": "SEO",
+    "description": "Yoast-like meta fields for any page or entry"
+  },
+  "options": {},
+  "attributes": {
+    "metaTitle": {
+      "type": "string"
+    },
+    "metaDescription": {
+      "type": "text"
+    },
+    "metaImage": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "metaImageAlt": {
+      "type": "string",
+      "pluginOptions": {
+        "content-manager": {
+          "label": "Meta image alt text",
+          "description": "Alt text for the share image. Output as og:image:alt and twitter:image:alt in the page head."
+        }
+      }
+    },
+    "canonicalURL": {
+      "type": "string",
+      "pluginOptions": {
+        "content-manager": {
+          "label": "Canonical URL"
+        }
+      }
+    },
+    "extraSeoHead": {
+      "type": "text",
+      "pluginOptions": {
+        "content-manager": {
+          "label": "Extra SEO (head markup)"
+        }
+      }
+    },
+    "noIndex": {
+      "type": "boolean",
+      "default": false
+    },
+    "noFollow": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

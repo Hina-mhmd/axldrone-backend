@@ -1,0 +1,52 @@
+{
+  "collectionName": "components_case_study_list_items",
+  "info": {
+    "displayName": "List Items",
+    "icon": "dashboard"
+  },
+  "options": {},
+  "attributes": {
+    "itemTitle": {
+      "type": "string"
+    },
+    "itemDescription": {
+      "type": "text"
+    },
+    "itemDate": {
+      "type": "string"
+    },
+    "itemTags": {
+      "type": "string"
+    },
+    "itemImage": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "itemImageAlt": {
+      "type": "string"
+    },
+    "buttonText": {
+      "type": "string"
+    },
+    "buttonLink": {
+      "type": "string"
+    },
+    "case_study_detail": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::case-study-detail.case-study-detail"
+    },
+    "blog_detail": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::blog-detail.blog-detail"
+    }
+  },
+  "config": {}
+}

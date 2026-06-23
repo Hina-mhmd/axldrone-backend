@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_blocks_news_sections",
+  "info": {
+    "displayName": "News Section",
+    "icon": "file",
+    "description": "News carousel section for homepage"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text",
+      "description": "Section intro (plain text)."
+    },
+    "ctaText": {
+      "type": "string"
+    },
+    "ctaLink": {
+      "type": "string"
+    },
+    "ctaOpenInNewTab": {
+      "type": "boolean",
+      "default": false,
+      "description": "When enabled, the section “View more” link opens in a new browser tab."
+    },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "home.news-item"
+    }
+  },
+  "config": {}
+}

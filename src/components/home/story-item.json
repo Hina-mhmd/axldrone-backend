@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_home_story_items",
+  "info": {
+    "displayName": "Story Item",
+    "icon": "play",
+    "description": "Tab label (use {highlight} for accent) and video URL."
+  },
+  "options": {},
+  "attributes": {
+    "tabLabel": {
+      "type": "text",
+      "description": "Write the full tab caption in this one field. To highlight a phrase, wrap it in {curly braces}. Example: {TKM Logistics} made their complex journey efficient by integration of axldrones' advanced tracking services."
+    },
+    "video": {
+      "type": "string",
+      "description": "Video URL (file path or YouTube URL)."
+    }
+  },
+  "config": {}
+}

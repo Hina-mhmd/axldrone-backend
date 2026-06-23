@@ -1,0 +1,48 @@
+{
+  "kind": "collectionType",
+  "collectionName": "softwares",
+  "info": {
+    "singularName": "software",
+    "pluralName": "softwares",
+    "displayName": "Software",
+    "description": "Software landing pages. Each entry is one page (use slug for the URL). Blocks and SEO work the same as before."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
+    },
+    "metaKeywords": {
+      "type": "text",
+      "maxLength": 500
+    },
+    "customCss": {
+      "type": "text"
+    },
+    "Blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "blocks.software-app-intro",
+        "blocks.software-audience-section",
+        "blocks.software-page-features-section",
+        "blocks.software-app-launch-banner",
+        "blocks.split-reveal-section",
+        "product.cta-banner-block"
+      ]
+    }
+  }
+}

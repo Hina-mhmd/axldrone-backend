@@ -1,0 +1,43 @@
+{
+  "collectionName": "components_blocks_faq_sections",
+  "info": {
+    "displayName": "FAQ Section",
+    "icon": "question",
+    "description": "Frequently asked questions section"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "ctaTitle": {
+      "type": "string",
+      "default": "",
+      "description": "Sidebar CTA heading (e.g. Still have a question?)."
+    },
+    "ctaDescription": {
+      "type": "text",
+      "default": "",
+      "description": "Short copy under the CTA heading."
+    },
+    "ctaButtonText": {
+      "type": "string",
+      "default": "",
+      "description": "Label for the CTA button."
+    },
+    "ctaButtonLink": {
+      "type": "string",
+      "default": "",
+      "description": "URL for the CTA button."
+    },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "home.faq-item"
+    }
+  },
+  "config": {}
+}

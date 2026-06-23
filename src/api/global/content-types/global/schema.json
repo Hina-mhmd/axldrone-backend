@@ -1,0 +1,90 @@
+{
+  "kind": "singleType",
+  "collectionName": "globals",
+  "info": {
+    "singularName": "global",
+    "pluralName": "globals",
+    "displayName": "Global",
+    "description": "Define global settings"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "siteName": {
+      "type": "string",
+      "required": true
+    },
+    "favicon": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos"
+      ]
+    },
+    "siteDescription": {
+      "type": "text",
+      "required": true
+    },
+    "defaultSeo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false,
+      "description": "Site-wide SEO defaults used when a page has no page-specific SEO."
+    },
+    "headerLogo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "headerMenu": {
+      "type": "component",
+      "component": "shared.menu-item",
+      "repeatable": true
+    },
+    "headerUtilityButtons": {
+      "type": "component",
+      "component": "shared.button",
+      "repeatable": true
+    },
+    "footerLogo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "footerColumns": {
+      "type": "component",
+      "component": "navigation.footer-column",
+      "repeatable": true
+    },
+    "footerMiddle": {
+      "type": "component",
+      "component": "shared.footer-middle",
+      "repeatable": false
+    },
+    "footerBottom": {
+      "type": "component",
+      "component": "shared.footer-bottom",
+      "repeatable": false
+    },
+    "whatsappNumber": {
+      "type": "string",
+      "default": "",
+      "description": "WhatsApp chat number for the site float button. Country code + number, digits only (e.g. 919876543210). No + or spaces required."
+    },
+    "mailchimpSubscribeUrl": {
+      "type": "text",
+      "description": "Mailchimp embedded form action URL (from Audience → Signup forms → Embedded forms → copy the form `action` URL). Powers the footer newsletter subscribe form."
+    }
+  }
+}

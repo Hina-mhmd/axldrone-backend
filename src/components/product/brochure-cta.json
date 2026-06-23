@@ -1,0 +1,46 @@
+{
+  "collectionName": "components_product_brochure_ctas",
+  "info": {
+    "displayName": "Brochure download CTA",
+    "icon": "filePdf",
+    "description": "Heading, brochure thumbnail, PDF link, and download button text."
+  },
+  "options": {},
+  "attributes": {
+    "headingId": {
+      "type": "string",
+      "default": "product-brochure-heading"
+    },
+    "title": {
+      "type": "string"
+    },
+    "brochureImage": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "brochureAlt": {
+      "type": "string"
+    },
+    "brochurePdfUrl": {
+      "type": "string"
+    },
+    "brochureDownloadFilename": {
+      "type": "string"
+    },
+    "downloadButtonText": {
+      "type": "string",
+      "default": "Download Brochure"
+    },
+    "buttons": {
+      "type": "component",
+      "repeatable": true,
+      "component": "product.action-button",
+      "description": "Optional multiple download/action buttons. When set, replaces the single PDF + download button fields above."
+    }
+  },
+  "config": {}
+}

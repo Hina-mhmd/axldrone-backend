@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_navigation_footer_columns",
+  "info": {
+    "displayName": "Footer Column",
+    "icon": "apps",
+    "description": "Footer column with optional heading and links"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "isLink": {
+      "type": "boolean"
+    },
+    "headingUrl": {
+      "type": "string",
+      "default": "",
+      "description": "When isLink is on: path or URL for the heading. Type shop or /shop — saved as /shop on the site."
+    },
+    "columnIndex": {
+      "type": "enumeration",
+      "enum": ["1", "2", "3", "4", "5"],
+      "default": "1",
+      "required": true,
+      "description": "Footer layout column (1 = left stack with Home/Shop, 2 = Drones/Components, 3 = Software/Kits, 4 = Solutions, 5 = Insights)."
+    },
+    "links": {
+      "type": "component",
+      "component": "shared.navigation-link",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

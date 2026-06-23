@@ -1,0 +1,45 @@
+{
+  "collectionName": "components_blocks_split_reveal_sections",
+  "info": {
+    "displayName": "Split Reveal Section",
+    "icon": "heading",
+    "description": "Intro split reveal: one plain-text line. Wrap phrases in {curly braces} for highlight styling (multiple allowed)."
+  },
+  "options": {},
+  "attributes": {
+    "subHead": {
+      "type": "string",
+      "conditions": {
+        "visible": {
+          "!=": [
+            {
+              "var": "isHeading"
+            },
+            false
+          ]
+        }
+      }
+    },
+    "headlineText": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text",
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "isHeading"
+            },
+            true
+          ]
+        }
+      }
+    },
+    "isHeading": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "config": {}
+}

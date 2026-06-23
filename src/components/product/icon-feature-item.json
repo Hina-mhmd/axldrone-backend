@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_product_icon_feature_items",
+  "info": {
+    "displayName": "Feature card (icon + title)",
+    "icon": "grid",
+    "description": "One item in the icon feature row under the hero. Each entry is a small card with an icon and label."
+  },
+  "options": {},
+  "attributes": {
+    "variant": {
+      "type": "enumeration",
+      "enum": ["dark", "light"],
+      "default": "dark",
+      "required": false,
+      "description": "Section style: dark adds dark-icon-features styling; light uses the default light icons row."
+    },
+    "icons": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.icons-list"
+    }
+  },
+  "config": {}
+}
